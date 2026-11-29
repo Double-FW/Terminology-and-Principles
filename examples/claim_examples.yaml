@@ -1,0 +1,37 @@
+# Synthetic example. Use the canonical registry for constitutional principles.
+objects:
+- id: CLM-001
+  type: claim
+  title: Renewal completion in the example
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: CLM-001
+  principles:
+  - P-002
+  - P-003
+  - P-201
+  - P-205
+  concepts:
+  - id: claim
+    label: Claim
+  relationships:
+  - predicate: supported_by
+    target: EVD-012
+  - predicate: challenged_by
+    target: EVD-013
+  knowledge_basis: inference
+  statement: Participants can complete the same synthetic renewal task under both
+    conditions.
+  status: partially_supported
+  confidence:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.

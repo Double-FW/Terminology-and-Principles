@@ -1,0 +1,666 @@
+{
+  "version": "1.0.0",
+  "objects": [
+    {
+      "id": "P-001",
+      "type": "principle",
+      "title": "People Are More Variable Than Systems",
+      "statement": "Human variability exceeds the ability of standards, technologies, processes and governance systems to fully represent it.",
+      "category": "constitutional",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-001"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative",
+      "implications": [
+        "Avoid assumptions about normal users.",
+        "Treat diversity as expected.",
+        "Expect edge cases."
+      ],
+      "anti_patterns": [
+        "Designing for average users.",
+        "Assuming standard compliance represents all experiences."
+      ]
+    },
+    {
+      "id": "P-002",
+      "type": "principle",
+      "title": "Evidence Outranks Opinion",
+      "statement": "Claims should be evaluated using evidence wherever evidence is available.",
+      "category": "constitutional",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-002"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative",
+      "implications": [
+        "Separate observation from interpretation.",
+        "State evidence limitations."
+      ],
+      "anti_patterns": [
+        "Unsupported assertions.",
+        "Authority without evidence."
+      ]
+    },
+    {
+      "id": "P-003",
+      "type": "principle",
+      "title": "Uncertainty Should Be Visible",
+      "statement": "Unknowns, gaps and confidence limitations should be surfaced.",
+      "category": "constitutional",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-003"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative",
+      "anti_patterns": [
+        "False certainty.",
+        "Hidden assumptions."
+      ]
+    },
+    {
+      "id": "P-004",
+      "type": "principle",
+      "title": "Provenance Must Be Preserved",
+      "statement": "Knowledge should remain traceable to identifiable sources.",
+      "category": "constitutional",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-004"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-005",
+      "type": "principle",
+      "title": "Governance Requires Ownership",
+      "statement": "Every significant decision, control and recommendation should have identifiable ownership.",
+      "category": "constitutional",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-005"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-101",
+      "type": "principle",
+      "title": "Accessibility Concerns Participation",
+      "statement": "Accessibility concerns whether people can participate meaningfully, not merely whether technical requirements are present.",
+      "category": "accessibility",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-101"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-102",
+      "type": "principle",
+      "title": "Accessibility Concerns Comparable Experience",
+      "statement": "Accessibility should be evaluated through comparable outcomes, effort, dignity, confidence and control.",
+      "category": "accessibility",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-102"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-103",
+      "type": "principle",
+      "title": "Comparable Experience Matters More Than Comparable Implementation",
+      "statement": "Equivalent implementation does not necessarily produce equivalent outcomes.",
+      "category": "accessibility",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-103"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-104",
+      "type": "principle",
+      "title": "Accessibility Outcomes Matter More Than Compliance Metrics",
+      "statement": "Compliance may support accessibility but does not guarantee accessibility.",
+      "category": "accessibility",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-104"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-105",
+      "type": "principle",
+      "title": "Accessibility Includes Independence, Dignity and Control",
+      "statement": "Accessibility evaluation should consider more than task completion.",
+      "category": "accessibility",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-105"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-201",
+      "type": "principle",
+      "title": "Claims Require Evidence",
+      "statement": "Claims should be supportable through evidence.",
+      "category": "assessment",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-201"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-202",
+      "type": "principle",
+      "title": "Assessment Limitations Must Be Recorded",
+      "statement": "Every assessment has limitations that should be documented.",
+      "category": "assessment",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-202"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-203",
+      "type": "principle",
+      "title": "Evidence Quality Must Be Visible",
+      "statement": "The strength, recency and relevance of evidence should be identifiable.",
+      "category": "assessment",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-203"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-204",
+      "type": "principle",
+      "title": "Do Not Average Across Dimensions",
+      "statement": "Performance in one area should not conceal failure in another.",
+      "category": "assessment",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-204"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-205",
+      "type": "principle",
+      "title": "Contradictory Evidence Must Be Retained",
+      "statement": "Assessment should record supporting and challenging evidence.",
+      "category": "assessment",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-205"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-301",
+      "type": "principle",
+      "title": "AI Supports Human Judgement",
+      "statement": "AI may assist decision-making but does not replace accountability.",
+      "category": "ai_governance",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-301"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-302",
+      "type": "principle",
+      "title": "AI Systems Must Distinguish Evidence From Inference",
+      "statement": "Outputs should make clear what is directly supported and what is inferred.",
+      "category": "ai_governance",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-302"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-303",
+      "type": "principle",
+      "title": "AI Systems Must Surface Confidence",
+      "statement": "Confidence levels should accompany significant recommendations.",
+      "category": "ai_governance",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-303"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-304",
+      "type": "principle",
+      "title": "AI Systems Must Not Invent Evidence",
+      "statement": "Evidence should be traceable and verifiable.",
+      "category": "ai_governance",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-304"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    },
+    {
+      "id": "P-305",
+      "type": "principle",
+      "title": "Recommendations Must Be Traceable",
+      "statement": "Recommendations should be traceable to findings, evidence and principles.",
+      "category": "ai_governance",
+      "state": "in_review",
+      "version": "1.0.0",
+      "owner": "Double FW Ltd",
+      "created": "2026-11-29",
+      "ontology_version": "3.0.0",
+      "authority": {
+        "level": "governance_frameworks",
+        "scope": "Double FW constitutional governance"
+      },
+      "provenance": [
+        {
+          "source": "governance/PRINCIPLE_REGISTRY.md",
+          "revision": "1.0.0",
+          "locator": "P-305"
+        }
+      ],
+      "principles": [],
+      "concepts": [
+        {
+          "id": "principle",
+          "label": "Principle"
+        }
+      ],
+      "relationships": [],
+      "knowledge_basis": "normative"
+    }
+  ]
+}

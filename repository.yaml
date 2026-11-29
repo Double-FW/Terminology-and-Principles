@@ -1,0 +1,9 @@
+repository:
+  id: double-fw/terminology-and-principles
+  title: Double FW Constitutional Knowledge Framework
+  version: 1.0.0
+  owner: Double FW Ltd
+  ontology_version: 3.0.0
+  principle_registry_version: 1.0.0
+  authority_level: governance_frameworks
+  review_cycle: At each constitutional release and when governing sources change

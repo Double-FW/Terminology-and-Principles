@@ -1,0 +1,26 @@
+# Canonical registry excerpt for schema validation.
+objects:
+- id: P-102
+  type: principle
+  title: Accessibility Concerns Comparable Experience
+  statement: Accessibility should be evaluated through comparable outcomes, effort,
+    dignity, confidence and control.
+  category: accessibility
+  state: in_review
+  version: 1.0.0
+  owner: Double FW Ltd
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: governance_frameworks
+    scope: Double FW constitutional governance
+  provenance:
+  - source: governance/PRINCIPLE_REGISTRY.md
+    revision: 1.0.0
+    locator: P-102
+  principles: []
+  concepts:
+  - id: principle
+    label: Principle
+  relationships: []
+  knowledge_basis: normative

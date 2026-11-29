@@ -1,5 +1,7 @@
 # Governing meanings and changes
 
+This page governs specialist glossary entries. See [constitutional repository governance](governance/REPOSITORY_GOVERNANCE.md) for ecosystem authority, structured knowledge objects and repository adoption.
+
 ## Purpose
 
 Keep meanings consistent while preserving justified differences, human language preferences and the authority of original sources.

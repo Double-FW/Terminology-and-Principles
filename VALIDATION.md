@@ -1,5 +1,7 @@
 # What was checked
 
+For current constitutional validation, see [the constitutional validation gates](governance/VALIDATION_TESTS.md). This page records the historical specialist glossary baseline.
+
 20 November 2026 · Version 0.2.0
 
 ## Original baseline

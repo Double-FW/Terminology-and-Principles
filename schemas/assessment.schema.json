@@ -1,0 +1,286 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://double-fw.github.io/Terminology-and-Principles/schemas/assessment.schema.json",
+  "title": "Assessment",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^ASM-[0-9]{3,}$"
+    },
+    "type": {
+      "const": "assessment"
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "description": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "state": {
+      "enum": [
+        "draft",
+        "in_review",
+        "active",
+        "superseded",
+        "retired"
+      ]
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "owner": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "created": {
+      "type": "string",
+      "format": "date"
+    },
+    "ontology_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "authority": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "legislation",
+            "regulation",
+            "formal_standards",
+            "organisational_policy",
+            "governance_frameworks",
+            "guidance",
+            "opinion"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "level",
+        "scope"
+      ],
+      "additionalProperties": false
+    },
+    "provenance": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "source": {
+            "type": "string",
+            "format": "uri-reference",
+            "minLength": 1
+          },
+          "revision": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          },
+          "locator": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "source",
+          "revision",
+          "locator"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "principles": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^P-[0-9]{3}$"
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "concepts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]+$"
+          },
+          "label": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "label"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 1
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "predicate": {
+            "type": "string",
+            "pattern": "^[a-z][a-z0-9_]+$"
+          },
+          "target": {
+            "type": "string",
+            "pattern": "^(?:P|CLM|EVD|FND|ASM|REC|CTL|RSK|DEC|OUT|CE|ENT)-[0-9]{3,}$"
+          }
+        },
+        "required": [
+          "predicate",
+          "target"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "review": {
+      "type": "object",
+      "properties": {
+        "reviewer": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        },
+        "reviewed_on": {
+          "type": "string",
+          "format": "date"
+        },
+        "next_review": {
+          "type": "string",
+          "format": "date"
+        }
+      },
+      "required": [
+        "reviewer",
+        "reviewed_on",
+        "next_review"
+      ],
+      "additionalProperties": false
+    },
+    "limitations": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1,
+        "pattern": "\\S"
+      },
+      "uniqueItems": true,
+      "minItems": 0
+    },
+    "knowledge_basis": {
+      "enum": [
+        "observation",
+        "inference",
+        "normative",
+        "hypothesis"
+      ]
+    },
+    "scope": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "methodology": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "assessor": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "\\S"
+    },
+    "confidence": {
+      "type": "object",
+      "properties": {
+        "level": {
+          "enum": [
+            "high",
+            "moderate",
+            "low",
+            "unknown"
+          ]
+        },
+        "rationale": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "level",
+        "rationale"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "id",
+    "type",
+    "title",
+    "state",
+    "version",
+    "owner",
+    "created",
+    "ontology_version",
+    "authority",
+    "provenance",
+    "principles",
+    "concepts",
+    "relationships",
+    "knowledge_basis",
+    "scope",
+    "methodology",
+    "assessor",
+    "confidence",
+    "limitations"
+  ],
+  "additionalProperties": false,
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "state": {
+            "enum": [
+              "active",
+              "superseded",
+              "retired"
+            ]
+          }
+        }
+      },
+      "then": {
+        "required": [
+          "review"
+        ]
+      }
+    }
+  ]
+}

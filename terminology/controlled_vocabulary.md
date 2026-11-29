@@ -1,0 +1,40 @@
+# Controlled vocabulary
+
+The canonical identifiers and labels come from [ontology.json](../governance/ontology.json). Use the exact ID and label in a structured concept reference. Use ordinary grammatical forms in prose and retain the language of external authorities, quoted sources and participant self-description.
+
+| ID | Canonical label | Meaning | Default principle IDs |
+| --- | --- | --- | --- |
+| `person` | Person | An individual who participates in, is affected by, or has a role in an activity. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `community` | Community | A group connected by a shared experience, affiliation, interest or context. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `stakeholder` | Stakeholder | A person, community or organisation with an interest, responsibility or exposure to an outcome. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `goal` | Goal | An end a person, community or organisation intends to achieve. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `task` | Task | An activity undertaken to advance a goal, with a context and a recognisable completion condition. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `journey` | Journey | A sequence of tasks and interactions over time and across channels. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `interaction` | Interaction | An exchange between a person or agent and a system, person or resource. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `outcome` | Outcome | An observable consequence for a person, community or service within a stated context. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `need` | Need | A condition that must be addressed to enable participation in a stated context. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `barrier` | Barrier | A feature of an environment, process or system that restricts participation. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `accommodation` | Accommodation | An adjustment that addresses a barrier or meets a need in a particular context. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `capability` | Capability | An ability available to an actor or system under stated conditions. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+| `policy` | Policy | An authorised rule or commitment that applies within a defined organisational scope. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `control` | Control | A measure designed to prevent, detect or reduce a risk. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `risk` | Risk | The possibility that an uncertain event or condition will affect an outcome. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `evidence` | Evidence | Traceable information used to support, challenge or qualify an assertion. | [P-002](../governance/PRINCIPLE_REGISTRY.md#p-002), [P-003](../governance/PRINCIPLE_REGISTRY.md#p-003), [P-201](../governance/PRINCIPLE_REGISTRY.md#p-201) |
+| `assessment` | Assessment | A structured evaluation with a scope, method, assessor and limitations. | [P-002](../governance/PRINCIPLE_REGISTRY.md#p-002), [P-003](../governance/PRINCIPLE_REGISTRY.md#p-003), [P-201](../governance/PRINCIPLE_REGISTRY.md#p-201) |
+| `decision` | Decision | A determination made by an authorised person or role within a stated scope. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `practice` | Practice | A repeatable way of working towards a purpose or implementing a policy. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `ownership` | Ownership | Accountability assigned to an identifiable person, team or role within a scope. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `resource` | Resource | An identifiable artefact, service or source that can be accessed or used. | [P-004](../governance/PRINCIPLE_REGISTRY.md#p-004) |
+| `agent` | Agent | A system that interprets goals or instructions and selects or performs actions within delegated authority. | [P-301](../governance/PRINCIPLE_REGISTRY.md#p-301), [P-302](../governance/PRINCIPLE_REGISTRY.md#p-302), [P-304](../governance/PRINCIPLE_REGISTRY.md#p-304) |
+| `knowledge_object` | Knowledge Object | A versioned record with a stable identifier and a defined type, provenance and relationships. | [P-004](../governance/PRINCIPLE_REGISTRY.md#p-004) |
+| `recommendation` | Recommendation | A proposed action traceable to findings and subject to accountable judgement. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `confidence` | Confidence | An explicit judgement about how strongly the available evidence supports an interpretation. | [P-002](../governance/PRINCIPLE_REGISTRY.md#p-002), [P-003](../governance/PRINCIPLE_REGISTRY.md#p-003), [P-201](../governance/PRINCIPLE_REGISTRY.md#p-201) |
+| `provenance` | Provenance | The traceable origin, revision and location of an artefact or statement. | [P-004](../governance/PRINCIPLE_REGISTRY.md#p-004) |
+| `principle` | Principle | A persistent proposition that governs reasoning or practice within a stated scope. | [P-005](../governance/PRINCIPLE_REGISTRY.md#p-005) |
+| `claim` | Claim | An assertion with an identified owner, scope, epistemic status and an evidence obligation. | [P-002](../governance/PRINCIPLE_REGISTRY.md#p-002), [P-003](../governance/PRINCIPLE_REGISTRY.md#p-003), [P-201](../governance/PRINCIPLE_REGISTRY.md#p-201) |
+| `assertion` | Assertion | A proposition put forward for consideration, including an unassessed statement. | [P-002](../governance/PRINCIPLE_REGISTRY.md#p-002), [P-003](../governance/PRINCIPLE_REGISTRY.md#p-003), [P-201](../governance/PRINCIPLE_REGISTRY.md#p-201) |
+| `finding` | Finding | A result recorded through a structured assessment, linked to the evidence used. | [P-002](../governance/PRINCIPLE_REGISTRY.md#p-002), [P-003](../governance/PRINCIPLE_REGISTRY.md#p-003), [P-201](../governance/PRINCIPLE_REGISTRY.md#p-201) |
+| `measure` | Measure | An operational definition of an observable indicator including its unit or scale. | [P-002](../governance/PRINCIPLE_REGISTRY.md#p-002), [P-003](../governance/PRINCIPLE_REGISTRY.md#p-003), [P-201](../governance/PRINCIPLE_REGISTRY.md#p-201) |
+| `comparable_experience` | Comparable Experience | An evidence-based comparison of participation for the same task or equivalent outcome across groups or conditions, kept separate by dimension. | [P-001](../governance/PRINCIPLE_REGISTRY.md#p-001), [P-101](../governance/PRINCIPLE_REGISTRY.md#p-101), [P-102](../governance/PRINCIPLE_REGISTRY.md#p-102) |
+
+Default principles guide initial applicability review. Each record names its governing principles. For a local extension, declare its mapping and boundary as described in [repository governance](../governance/REPOSITORY_GOVERNANCE.md).

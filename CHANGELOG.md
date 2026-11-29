@@ -1,5 +1,11 @@
 # Changes
 
+## 1.0.0 · Constitutional knowledge framework
+
+- Establish the ecosystem ontology, principle registry, authority hierarchy and adoption model.
+- Add eleven object schemas, executable semantic validation and version-pinned MCP reference lookups.
+- Preserve the specialist glossary, its recorded approvals and the existing dataset export scope.
+
 ## Hugging Face publication setup — 20 November 2026
 
 - Added a fixed-destination weekly/manual publisher for the owner-requested terminology dataset.
