@@ -1,8 +1,10 @@
-# Double-FW terminology: current position
+# Double FW specialist terminology: adoption record
 
 **Version 0.2.0 · 20 November 2026 · Scoped owner decisions recorded**
 
 Gareth approved decisions 1–5, 7 and 8. For decision 6, he supplied a separate Agentic Robustness definition and proposed an agentic framework. See the [owner decision record](review/OWNER_DECISIONS_2026-11-20.md).
+
+Use the [Constitutional Knowledge Framework](README.md) to navigate the current governance layer. This page preserves the specialist terminology decision scope.
 
 ## What changed
 
@@ -40,11 +42,3 @@ These are editorial proposals; they do not silently change Gareth's definition.
 The original baseline remains 27 public repositories at their 20 November 2026 collection revisions: 557 Markdown/licence blobs matched to Git hashes, 417 Markdown files scanned and 113 path-based exclusions. New owner terms have not been assigned invented usage counts; they are marked not rescanned.
 
 This is not a fresh audit of all outward links or source claims. W3C explanations and a specifically pinned MCP cancellation/architecture edition were inspected for the comparisons; the pinned MCP edition is not claimed as latest.
-
-## Publication
-
-The package is ready to populate **Double-FW-Terminology-and-Principles**. No new GitHub repository has yet been created, no existing repository has been rewritten and no Hugging Face publication has occurred in this revision.
-
-To create the destination when ready, open [GitHub: create a repository](https://github.com/new), choose **Double-FW** as owner, use the suggested name and select **Public**. Leave automatic README/licence/.gitignore creation unticked if using this complete package. Once access is available we can populate it together without asking you to edit structured data.
-
-Monitoring and Hugging Face publication remain separate future setup tasks. No schedule is installed by these documents.

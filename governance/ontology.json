@@ -1,0 +1,974 @@
+{
+  "ontology_version": "3.0.0",
+  "principle_registry_version": "1.0.0",
+  "entities": {
+    "person": {
+      "label": "Person",
+      "definition": "An individual who participates in, is affected by, or has a role in an activity.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "community": {
+      "label": "Community",
+      "definition": "A group connected by a shared experience, affiliation, interest or context.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "stakeholder": {
+      "label": "Stakeholder",
+      "definition": "A person, community or organisation with an interest, responsibility or exposure to an outcome.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "goal": {
+      "label": "Goal",
+      "definition": "An end a person, community or organisation intends to achieve.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "task": {
+      "label": "Task",
+      "definition": "An activity undertaken to advance a goal, with a context and a recognisable completion condition.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "journey": {
+      "label": "Journey",
+      "definition": "A sequence of tasks and interactions over time and across channels.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "interaction": {
+      "label": "Interaction",
+      "definition": "An exchange between a person or agent and a system, person or resource.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "outcome": {
+      "label": "Outcome",
+      "definition": "An observable consequence for a person, community or service within a stated context.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "need": {
+      "label": "Need",
+      "definition": "A condition that must be addressed to enable participation in a stated context.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "barrier": {
+      "label": "Barrier",
+      "definition": "A feature of an environment, process or system that restricts participation.",
+      "record_kind": "entity",
+      "glossary_id": "DFW-T0014",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "accommodation": {
+      "label": "Accommodation",
+      "definition": "An adjustment that addresses a barrier or meets a need in a particular context.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "capability": {
+      "label": "Capability",
+      "definition": "An ability available to an actor or system under stated conditions.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    },
+    "policy": {
+      "label": "Policy",
+      "definition": "An authorised rule or commitment that applies within a defined organisational scope.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "control": {
+      "label": "Control",
+      "definition": "A measure designed to prevent, detect or reduce a risk.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "risk": {
+      "label": "Risk",
+      "definition": "The possibility that an uncertain event or condition will affect an outcome.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "evidence": {
+      "label": "Evidence",
+      "definition": "Traceable information used to support, challenge or qualify an assertion.",
+      "record_kind": "object",
+      "glossary_id": "DFW-T0058",
+      "default_principles": [
+        "P-002",
+        "P-003",
+        "P-201"
+      ]
+    },
+    "assessment": {
+      "label": "Assessment",
+      "definition": "A structured evaluation with a scope, method, assessor and limitations.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-002",
+        "P-003",
+        "P-201"
+      ]
+    },
+    "decision": {
+      "label": "Decision",
+      "definition": "A determination made by an authorised person or role within a stated scope.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "practice": {
+      "label": "Practice",
+      "definition": "A repeatable way of working towards a purpose or implementing a policy.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "ownership": {
+      "label": "Ownership",
+      "definition": "Accountability assigned to an identifiable person, team or role within a scope.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "resource": {
+      "label": "Resource",
+      "definition": "An identifiable artefact, service or source that can be accessed or used.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-004"
+      ]
+    },
+    "agent": {
+      "label": "Agent",
+      "definition": "A system that interprets goals or instructions and selects or performs actions within delegated authority.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-301",
+        "P-302",
+        "P-304"
+      ]
+    },
+    "knowledge_object": {
+      "label": "Knowledge Object",
+      "definition": "A versioned record with a stable identifier and a defined type, provenance and relationships.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-004"
+      ]
+    },
+    "recommendation": {
+      "label": "Recommendation",
+      "definition": "A proposed action traceable to findings and subject to accountable judgement.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "confidence": {
+      "label": "Confidence",
+      "definition": "An explicit judgement about how strongly the available evidence supports an interpretation.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-002",
+        "P-003",
+        "P-201"
+      ]
+    },
+    "provenance": {
+      "label": "Provenance",
+      "definition": "The traceable origin, revision and location of an artefact or statement.",
+      "record_kind": "entity",
+      "glossary_id": "DFW-T0059",
+      "default_principles": [
+        "P-004"
+      ]
+    },
+    "principle": {
+      "label": "Principle",
+      "definition": "A persistent proposition that governs reasoning or practice within a stated scope.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-005"
+      ]
+    },
+    "claim": {
+      "label": "Claim",
+      "definition": "An assertion with an identified owner, scope, epistemic status and an evidence obligation.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-002",
+        "P-003",
+        "P-201"
+      ]
+    },
+    "assertion": {
+      "label": "Assertion",
+      "definition": "A proposition put forward for consideration, including an unassessed statement.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-002",
+        "P-003",
+        "P-201"
+      ]
+    },
+    "finding": {
+      "label": "Finding",
+      "definition": "A result recorded through a structured assessment, linked to the evidence used.",
+      "record_kind": "object",
+      "default_principles": [
+        "P-002",
+        "P-003",
+        "P-201"
+      ]
+    },
+    "measure": {
+      "label": "Measure",
+      "definition": "An operational definition of an observable indicator including its unit or scale.",
+      "record_kind": "entity",
+      "default_principles": [
+        "P-002",
+        "P-003",
+        "P-201"
+      ]
+    },
+    "comparable_experience": {
+      "label": "Comparable Experience",
+      "definition": "An evidence-based comparison of participation for the same task or equivalent outcome across groups or conditions, kept separate by dimension.",
+      "record_kind": "object",
+      "glossary_id": "DFW-T0006",
+      "default_principles": [
+        "P-001",
+        "P-101",
+        "P-102"
+      ]
+    }
+  },
+  "object_prefixes": {
+    "principle": "P",
+    "claim": "CLM",
+    "evidence": "EVD",
+    "finding": "FND",
+    "assessment": "ASM",
+    "recommendation": "REC",
+    "control": "CTL",
+    "risk": "RSK",
+    "decision": "DEC",
+    "outcome": "OUT",
+    "comparable_experience": "CE"
+  },
+  "authority_ranks": {
+    "legislation": 1,
+    "regulation": 2,
+    "formal_standards": 3,
+    "organisational_policy": 4,
+    "governance_frameworks": 5,
+    "guidance": 6,
+    "opinion": 7
+  },
+  "relationship_rules": {
+    "participates_in": [
+      {
+        "source_types": [
+          "person",
+          "community",
+          "stakeholder",
+          "agent"
+        ],
+        "target_types": [
+          "journey",
+          "task",
+          "interaction"
+        ]
+      }
+    ],
+    "member_of": [
+      {
+        "source_types": [
+          "person"
+        ],
+        "target_types": [
+          "community"
+        ]
+      }
+    ],
+    "pursues": [
+      {
+        "source_types": [
+          "person",
+          "community",
+          "stakeholder",
+          "agent"
+        ],
+        "target_types": [
+          "goal"
+        ]
+      }
+    ],
+    "advances": [
+      {
+        "source_types": [
+          "task",
+          "outcome"
+        ],
+        "target_types": [
+          "goal"
+        ]
+      }
+    ],
+    "contains": [
+      {
+        "source_types": [
+          "journey"
+        ],
+        "target_types": [
+          "task",
+          "interaction"
+        ]
+      },
+      {
+        "source_types": [
+          "task"
+        ],
+        "target_types": [
+          "interaction"
+        ]
+      }
+    ],
+    "addresses": [
+      {
+        "source_types": [
+          "accommodation",
+          "practice",
+          "control"
+        ],
+        "target_types": [
+          "need",
+          "barrier"
+        ]
+      }
+    ],
+    "has_need": [
+      {
+        "source_types": [
+          "person",
+          "community",
+          "stakeholder"
+        ],
+        "target_types": [
+          "need"
+        ]
+      }
+    ],
+    "limits": [
+      {
+        "source_types": [
+          "barrier"
+        ],
+        "target_types": [
+          "task",
+          "interaction",
+          "outcome",
+          "capability"
+        ]
+      }
+    ],
+    "enables": [
+      {
+        "source_types": [
+          "capability",
+          "accommodation",
+          "control",
+          "practice"
+        ],
+        "target_types": [
+          "task",
+          "interaction",
+          "outcome"
+        ]
+      }
+    ],
+    "has_capability": [
+      {
+        "source_types": [
+          "person",
+          "community",
+          "agent"
+        ],
+        "target_types": [
+          "capability"
+        ]
+      }
+    ],
+    "assigns": [
+      {
+        "source_types": [
+          "ownership"
+        ],
+        "target_types": [
+          "person",
+          "community",
+          "stakeholder"
+        ]
+      }
+    ],
+    "accountable_for": [
+      {
+        "source_types": [
+          "ownership"
+        ],
+        "target_types": [
+          "policy",
+          "control",
+          "risk",
+          "decision",
+          "recommendation",
+          "resource"
+        ]
+      }
+    ],
+    "uses": [
+      {
+        "source_types": [
+          "agent",
+          "task",
+          "practice"
+        ],
+        "target_types": [
+          "resource",
+          "capability"
+        ]
+      },
+      {
+        "source_types": [
+          "assessment"
+        ],
+        "target_types": [
+          "evidence",
+          "measure"
+        ]
+      }
+    ],
+    "based_on": [
+      {
+        "source_types": [
+          "evidence"
+        ],
+        "target_types": [
+          "resource",
+          "provenance"
+        ]
+      }
+    ],
+    "refines": [
+      {
+        "source_types": [
+          "claim"
+        ],
+        "target_types": [
+          "assertion"
+        ]
+      }
+    ],
+    "informs": [
+      {
+        "source_types": [
+          "principle"
+        ],
+        "target_types": [
+          "assessment",
+          "policy",
+          "practice"
+        ]
+      }
+    ],
+    "constrains": [
+      {
+        "source_types": [
+          "principle"
+        ],
+        "target_types": [
+          "claim"
+        ]
+      }
+    ],
+    "records_confidence_in": [
+      {
+        "source_types": [
+          "confidence"
+        ],
+        "target_types": [
+          "claim",
+          "finding",
+          "assessment",
+          "recommendation",
+          "comparable_experience"
+        ]
+      }
+    ],
+    "records_origin_of": [
+      {
+        "source_types": [
+          "provenance"
+        ],
+        "target_types": [
+          "principle",
+          "claim",
+          "evidence",
+          "finding",
+          "assessment",
+          "recommendation",
+          "control",
+          "risk",
+          "decision",
+          "outcome",
+          "comparable_experience"
+        ]
+      }
+    ],
+    "describes": [
+      {
+        "source_types": [
+          "knowledge_object"
+        ],
+        "target_types": [
+          "person",
+          "community",
+          "stakeholder",
+          "goal",
+          "task",
+          "journey",
+          "interaction",
+          "outcome",
+          "need",
+          "barrier",
+          "accommodation",
+          "capability",
+          "policy",
+          "control",
+          "risk",
+          "evidence",
+          "assessment",
+          "decision",
+          "practice",
+          "ownership",
+          "resource",
+          "agent",
+          "knowledge_object",
+          "recommendation",
+          "confidence",
+          "provenance",
+          "principle",
+          "claim",
+          "assertion",
+          "finding",
+          "measure",
+          "comparable_experience"
+        ]
+      }
+    ],
+    "supported_by": [
+      {
+        "source_types": [
+          "claim"
+        ],
+        "target_types": [
+          "evidence"
+        ]
+      }
+    ],
+    "challenged_by": [
+      {
+        "source_types": [
+          "claim"
+        ],
+        "target_types": [
+          "evidence"
+        ]
+      }
+    ],
+    "contradicts": [
+      {
+        "source_types": [
+          "claim"
+        ],
+        "target_types": [
+          "claim"
+        ]
+      }
+    ],
+    "evaluates": [
+      {
+        "source_types": [
+          "assessment"
+        ],
+        "target_types": [
+          "claim",
+          "comparable_experience",
+          "control",
+          "outcome"
+        ]
+      }
+    ],
+    "result_of": [
+      {
+        "source_types": [
+          "finding"
+        ],
+        "target_types": [
+          "assessment"
+        ]
+      }
+    ],
+    "supports": [
+      {
+        "source_types": [
+          "finding"
+        ],
+        "target_types": [
+          "claim"
+        ]
+      }
+    ],
+    "identifies": [
+      {
+        "source_types": [
+          "finding"
+        ],
+        "target_types": [
+          "barrier",
+          "risk"
+        ]
+      }
+    ],
+    "derived_from": [
+      {
+        "source_types": [
+          "recommendation"
+        ],
+        "target_types": [
+          "finding"
+        ]
+      }
+    ],
+    "arises_from": [
+      {
+        "source_types": [
+          "risk"
+        ],
+        "target_types": [
+          "finding"
+        ]
+      }
+    ],
+    "mitigated_by": [
+      {
+        "source_types": [
+          "risk"
+        ],
+        "target_types": [
+          "control"
+        ]
+      }
+    ],
+    "governed_by": [
+      {
+        "source_types": [
+          "control",
+          "practice"
+        ],
+        "target_types": [
+          "policy"
+        ]
+      }
+    ],
+    "requires_evidence": [
+      {
+        "source_types": [
+          "control"
+        ],
+        "target_types": [
+          "evidence"
+        ]
+      }
+    ],
+    "considers": [
+      {
+        "source_types": [
+          "decision"
+        ],
+        "target_types": [
+          "recommendation",
+          "evidence"
+        ]
+      }
+    ],
+    "influences": [
+      {
+        "source_types": [
+          "decision"
+        ],
+        "target_types": [
+          "outcome"
+        ]
+      }
+    ],
+    "evidenced_by": [
+      {
+        "source_types": [
+          "finding",
+          "outcome",
+          "comparable_experience"
+        ],
+        "target_types": [
+          "evidence"
+        ]
+      }
+    ],
+    "measured_by": [
+      {
+        "source_types": [
+          "outcome",
+          "comparable_experience"
+        ],
+        "target_types": [
+          "measure"
+        ]
+      }
+    ],
+    "compares_task": [
+      {
+        "source_types": [
+          "comparable_experience"
+        ],
+        "target_types": [
+          "task"
+        ]
+      }
+    ],
+    "compares_group": [
+      {
+        "source_types": [
+          "comparable_experience"
+        ],
+        "target_types": [
+          "community"
+        ]
+      }
+    ],
+    "assesses_outcome": [
+      {
+        "source_types": [
+          "comparable_experience"
+        ],
+        "target_types": [
+          "outcome"
+        ]
+      }
+    ],
+    "supersedes": [
+      {
+        "source_types": [
+          "principle",
+          "claim",
+          "evidence",
+          "finding",
+          "assessment",
+          "recommendation",
+          "control",
+          "risk",
+          "decision",
+          "outcome",
+          "comparable_experience"
+        ],
+        "target_types": [
+          "principle",
+          "claim",
+          "evidence",
+          "finding",
+          "assessment",
+          "recommendation",
+          "control",
+          "risk",
+          "decision",
+          "outcome",
+          "comparable_experience"
+        ]
+      }
+    ]
+  },
+  "relationship_requirements": {
+    "claim": [
+      {
+        "predicates": [
+          "supported_by",
+          "challenged_by"
+        ],
+        "min": 1,
+        "states": [
+          "active",
+          "superseded",
+          "retired"
+        ],
+        "code": "CLAIM_EVIDENCE"
+      }
+    ],
+    "assessment": [
+      {
+        "predicates": [
+          "uses"
+        ],
+        "target_type": "evidence",
+        "min": 1,
+        "code": "ASSESSMENT_EVIDENCE"
+      }
+    ],
+    "finding": [
+      {
+        "predicates": [
+          "result_of"
+        ],
+        "min": 1,
+        "max": 1,
+        "code": "FINDING_ASSESSMENT"
+      },
+      {
+        "predicates": [
+          "evidenced_by"
+        ],
+        "min": 1,
+        "code": "FINDING_EVIDENCE"
+      }
+    ],
+    "recommendation": [
+      {
+        "predicates": [
+          "derived_from"
+        ],
+        "min": 1,
+        "code": "RECOMMENDATION_FINDING"
+      }
+    ],
+    "risk": [
+      {
+        "predicates": [
+          "arises_from"
+        ],
+        "min": 1,
+        "code": "RISK_FINDING"
+      }
+    ],
+    "decision": [
+      {
+        "predicates": [
+          "considers"
+        ],
+        "min": 1,
+        "code": "DECISION_BASIS"
+      }
+    ],
+    "outcome": [
+      {
+        "predicates": [
+          "measured_by"
+        ],
+        "min": 1,
+        "code": "OUTCOME_MEASURE"
+      }
+    ],
+    "comparable_experience": [
+      {
+        "predicates": [
+          "compares_task"
+        ],
+        "min": 1,
+        "max": 1,
+        "code": "COMPARISON_TASK"
+      },
+      {
+        "predicates": [
+          "compares_group"
+        ],
+        "min": 2,
+        "code": "COMPARISON_GROUPS"
+      },
+      {
+        "predicates": [
+          "measured_by"
+        ],
+        "min": 1,
+        "code": "COMPARISON_MEASURE"
+      }
+    ]
+  },
+  "experience_dimensions": [
+    "completion",
+    "confidence",
+    "independence",
+    "effort",
+    "control",
+    "understanding",
+    "dignity"
+  ]
+}

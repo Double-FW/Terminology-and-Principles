@@ -1,0 +1,68 @@
+# Synthetic example. Use the canonical registry for constitutional principles.
+objects:
+- id: EVD-012
+  type: evidence
+  title: First synthetic renewal observation
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: EVD-012
+  principles: &id001
+  - P-004
+  - P-203
+  concepts:
+  - id: evidence
+    label: Evidence
+  relationships: []
+  knowledge_basis: observation
+  evidence_type: usability_testing
+  collection_method: Scripted fixture observation under both conditions
+  collected_on: '2026-11-29'
+  quality:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  confidence:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  limitations:
+  - No real participants or service traffic.
+- id: EVD-013
+  type: evidence
+  title: Contrary synthetic renewal observation
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: EVD-013
+  principles: *id001
+  concepts:
+  - id: evidence
+    label: Evidence
+  relationships: []
+  knowledge_basis: observation
+  evidence_type: observation
+  collection_method: Scripted rerun under the keyboard-only condition
+  collected_on: '2026-11-29'
+  quality:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  confidence:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  limitations:
+  - Single scripted rerun.

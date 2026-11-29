@@ -1,0 +1,318 @@
+# Synthetic example. Use the canonical registry for constitutional principles.
+entities:
+- id: ENT-001
+  type: task
+  title: Renew an example permit
+  owner: Example service owner
+  relationships: []
+- id: ENT-002
+  type: community
+  title: Scripted pointer condition
+  owner: Example service owner
+  relationships: []
+- id: ENT-003
+  type: community
+  title: Scripted keyboard-only condition
+  owner: Example service owner
+  relationships: []
+- id: ENT-004
+  type: barrier
+  title: Focus loss after interruption
+  owner: Example service owner
+  relationships: []
+- id: ENT-005
+  type: measure
+  title: Number of assistance events per completed renewal
+  owner: Example service owner
+  relationships: []
+- id: ENT-006
+  type: measure
+  title: Reached renewal confirmation, yes or no
+  owner: Example service owner
+  relationships: []
+objects:
+- id: ASM-001
+  type: assessment
+  title: Permit renewal assessment
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: ASM-001
+  principles:
+  - P-102
+  - P-202
+  - P-204
+  concepts:
+  - id: assessment
+    label: Assessment
+  relationships:
+  - predicate: uses
+    target: EVD-012
+  - predicate: uses
+    target: EVD-013
+  - predicate: evaluates
+    target: CLM-001
+  - predicate: evaluates
+    target: CE-001
+  knowledge_basis: observation
+  scope: Synthetic permit renewal comparison
+  methodology: Compare scripted results by dimension in a fixed fixture.
+  assessor: Example assessor
+  confidence:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  limitations:
+  - Synthetic demonstration only.
+- id: FND-001
+  type: finding
+  title: Keyboard-only recovery required help
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: FND-001
+  principles:
+  - P-102
+  - P-205
+  concepts:
+  - id: finding
+    label: Finding
+  relationships:
+  - predicate: result_of
+    target: ASM-001
+  - predicate: evidenced_by
+    target: EVD-013
+  - predicate: identifies
+    target: ENT-004
+  knowledge_basis: observation
+  statement: The scripted keyboard-only run needed assistance after interruption.
+  severity: high
+  confidence:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  limitations:
+  - The result applies to the scripted interruption.
+- id: RSK-001
+  type: risk
+  title: Loss of independent renewal
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: RSK-001
+  principles:
+  - P-001
+  - P-005
+  concepts:
+  - id: risk
+    label: Risk
+  relationships:
+  - predicate: arises_from
+    target: FND-001
+  - predicate: mitigated_by
+    target: CTL-001
+  knowledge_basis: inference
+  statement: People may be unable to recover without assistance.
+  impact: high
+  likelihood: unknown
+  risk_rating: unknown
+  rating_rationale: The fixture supplies no real-world frequency estimate.
+- id: CTL-001
+  type: control
+  title: Verify accessible renewal recovery
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: CTL-001
+  principles:
+  - P-005
+  - P-105
+  concepts:
+  - id: control
+    label: Control
+  relationships:
+  - predicate: requires_evidence
+    target: EVD-013
+  knowledge_basis: normative
+  purpose: Verify independent completion after interruption.
+  verification_method: Repeat the scripted scenario using a keyboard and compare dimensions.
+  review_cycle: Each affected release
+- id: REC-001
+  type: recommendation
+  title: Restore focus to the saved renewal step
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: REC-001
+  principles:
+  - P-101
+  - P-305
+  concepts:
+  - id: recommendation
+    label: Recommendation
+  relationships:
+  - predicate: derived_from
+    target: FND-001
+  knowledge_basis: inference
+  statement: Return focus to the point where the person can resume the renewal.
+  priority: high
+  confidence:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  rationale: The recorded loss of focus blocked independent recovery.
+- id: DEC-001
+  type: decision
+  title: Approve a controlled trial
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: DEC-001
+  principles:
+  - P-005
+  - P-301
+  concepts:
+  - id: decision
+    label: Decision
+  relationships:
+  - predicate: considers
+    target: REC-001
+  - predicate: considers
+    target: EVD-013
+  - predicate: influences
+    target: OUT-001
+  knowledge_basis: normative
+  statement: Try the proposed focus change in a representative environment.
+  decision_maker: Example service owner
+  rationale: The change addresses the recorded interruption and can be evaluated.
+  decided_on: '2026-11-29'
+  disposition: accepted
+- id: OUT-001
+  type: outcome
+  title: Independent renewal recovery
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: OUT-001
+  principles:
+  - P-104
+  concepts:
+  - id: outcome
+    label: Outcome
+  relationships:
+  - predicate: measured_by
+    target: ENT-005
+  knowledge_basis: normative
+  statement: A person can resume and complete renewal without help.
+  outcome_type: intended
+  context: Synthetic permit renewal comparison
+- id: CE-001
+  type: comparable_experience
+  title: Permit renewal comparison
+  state: draft
+  version: 1.0.0
+  owner: Example service owner
+  created: '2026-11-29'
+  ontology_version: 3.0.0
+  authority:
+    level: guidance
+    scope: Synthetic permit renewal comparison
+  provenance:
+  - source: examples/synthetic_permit_renewal.md
+    revision: fixture-1.0.0
+    locator: CE-001
+  principles:
+  - P-102
+  - P-204
+  concepts:
+  - id: comparable_experience
+    label: Comparable Experience
+  relationships:
+  - predicate: compares_task
+    target: ENT-001
+  - predicate: compares_group
+    target: ENT-002
+  - predicate: compares_group
+    target: ENT-003
+  - predicate: measured_by
+    target: ENT-005
+  - predicate: measured_by
+    target: ENT-006
+  - predicate: assesses_outcome
+    target: OUT-001
+  - predicate: evidenced_by
+    target: EVD-012
+  - predicate: evidenced_by
+    target: EVD-013
+  knowledge_basis: inference
+  context: Synthetic permit renewal comparison
+  comparison_basis: Compare the same task by input condition on the fixture. Groups
+    are scenario labels.
+  status: partially_comparable
+  confidence:
+    level: low
+    rationale: Small synthetic fixture with controlled conditions.
+  dimensions:
+  - dimension: completion
+    measure: ENT-006
+    result: comparable
+    rationale: Both scripted conditions reached the confirmation screen.
+  - dimension: independence
+    measure: ENT-005
+    result: not_comparable
+    rationale: The rerun needed assistance after interruption.
+  limitations:
+  - Synthetic example. No population inference is warranted.
