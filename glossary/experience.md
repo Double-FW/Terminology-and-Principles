@@ -65,7 +65,7 @@ The proposed additional Double-FW experience principle: meeting needs and reason
 - [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md)
   - Context located at line 15, under “The relationship between POUR and POURS”. This supports interpretation; it is not approval of this definition.
 
-**See also:** [Satisfaction](experience.md#dfw-t0025)
+**See also:** [Satisfaction](experience.md#dfw-t0025), [Feeling Valued](experience.md#dfw-t0032), [POURS](experience.md#dfw-t0108)
 
 <a id="dfw-t0025"></a>
 ## Satisfaction
@@ -145,6 +145,8 @@ The Double-FW emotional lens associated with Perceivable: investigating access, 
 - [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md)
   - Context located at line 33, under “The five emotional descriptions”. This supports interpretation; it is not approval of this definition.
 
+**See also:** [Perceivable](standards-and-external-terms.md#dfw-t0149), [POURS](experience.md#dfw-t0108)
+
 <a id="dfw-t0029"></a>
 ## Feeling Capable
 
@@ -164,6 +166,8 @@ The Double-FW emotional lens associated with Operable: investigating agency and 
 
 - [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md)
   - Context located at line 37, under “The five emotional descriptions”. This supports interpretation; it is not approval of this definition.
+
+**See also:** [Operable](standards-and-external-terms.md#dfw-t0150), [POURS](experience.md#dfw-t0108)
 
 <a id="dfw-t0030"></a>
 ## Feeling Confident
@@ -185,6 +189,8 @@ The Double-FW emotional lens associated with Understandable: investigating clari
 - [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md)
   - Context located at line 41, under “The five emotional descriptions”. This supports interpretation; it is not approval of this definition.
 
+**See also:** [Understandable](standards-and-external-terms.md#dfw-t0151), [POURS](experience.md#dfw-t0108)
+
 <a id="dfw-t0031"></a>
 ## Feeling Safe
 
@@ -205,7 +211,7 @@ The Double-FW emotional lens associated with Robust: investigating trust and the
 - [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md)
   - Context located at line 45, under “The five emotional descriptions”. This supports interpretation; it is not approval of this definition.
 
-**See also:** [Robust (WCAG)](standards-and-external-terms.md#dfw-t0152), [Agentic Robustness](agentic-principles-and-robustness.md#dfw-t0157)
+**See also:** [Robust (WCAG)](standards-and-external-terms.md#dfw-t0152), [Agentic Robustness](agentic-principles-and-robustness.md#dfw-t0157), [POURS](experience.md#dfw-t0108)
 
 <a id="dfw-t0032"></a>
 ## Feeling Valued
@@ -226,6 +232,8 @@ The Double-FW emotional lens associated with Satisfactory: investigating respect
 
 - [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md)
   - Context located at line 49, under “The five emotional descriptions”. This supports interpretation; it is not approval of this definition.
+
+**See also:** [Satisfactory](experience.md#dfw-t0024), [POURS](experience.md#dfw-t0108)
 
 <a id="dfw-t0033"></a>
 ## Task completion
@@ -409,5 +417,5 @@ The proposed Double-FW framework connecting POUR foundations, Satisfactory exper
 - [Double-FW/POUR-for-Branding-Systems-and-CX / POURS_Access_Experience_and_Brand_Promise.md](https://github.com/Double-FW/POUR-for-Branding-Systems-and-CX/blob/0410091af93053783ff8594f4404be1bf721f407/POURS_Access_Experience_and_Brand_Promise.md)
   - Context located at line 2, under “”. This supports interpretation; it is not approval of this definition.
 
-**See also:** [POUR](standards-and-external-terms.md#dfw-t0148), [LGIR](agentic-principles-and-robustness.md#dfw-t0158)
+**See also:** [POUR](standards-and-external-terms.md#dfw-t0148), [LGIR](agentic-principles-and-robustness.md#dfw-t0158), [Perceivable](standards-and-external-terms.md#dfw-t0149), [Operable](standards-and-external-terms.md#dfw-t0150), [Understandable](standards-and-external-terms.md#dfw-t0151), [Robust (WCAG)](standards-and-external-terms.md#dfw-t0152), [Satisfactory](experience.md#dfw-t0024), [Feeling Seen](experience.md#dfw-t0028), [Feeling Capable](experience.md#dfw-t0029), [Feeling Confident](experience.md#dfw-t0030), [Feeling Safe](experience.md#dfw-t0031), [Feeling Valued](experience.md#dfw-t0032)
 

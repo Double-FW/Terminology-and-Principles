@@ -20,7 +20,7 @@ def check(root=ROOT):
         schema=json.loads((root/'data/term.schema.json').read_text())
         catalogue=json.loads((root/'data/agentic-criteria.json').read_text())
     except (OSError,ValueError) as e:return [f'Unreadable canonical data: {e}']
-    source_map={(d['repository'],d['path']):d for d in manifest['scanned_documents']+manifest['excluded_from_literal_scan']}
+    source_map={(d['repository'],d['path']):d for d in manifest['scanned_documents']+manifest['excluded_from_literal_scan']+manifest.get('supplementary_documents',[])}
     ids=[t.get('id') for t in terms]
     if len(set(ids))!=len(ids):fail('Duplicate term ID')
     labels=[t.get('term','').casefold() for t in terms]

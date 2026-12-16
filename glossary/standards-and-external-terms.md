@@ -62,6 +62,8 @@ Information and controls can be presented through ways people can perceive.
 
 - [External primary reference](https://www.w3.org/WAI/WCAG22/Understanding/intro)
 
+**See also:** [Feeling Seen](experience.md#dfw-t0028), [POURS](experience.md#dfw-t0108)
+
 <a id="dfw-t0150"></a>
 ## Operable
 
@@ -78,6 +80,8 @@ People can operate the interface and its navigation.
 **Source context:**
 
 - [External primary reference](https://www.w3.org/WAI/WCAG22/Understanding/intro)
+
+**See also:** [Feeling Capable](experience.md#dfw-t0029), [POURS](experience.md#dfw-t0108)
 
 <a id="dfw-t0151"></a>
 ## Understandable
@@ -96,6 +100,8 @@ People can understand the information and interface operation.
 
 - [External primary reference](https://www.w3.org/WAI/WCAG22/Understanding/intro)
 
+**See also:** [Feeling Confident](experience.md#dfw-t0030), [POURS](experience.md#dfw-t0108)
+
 <a id="dfw-t0152"></a>
 ## Robust (WCAG)
 
@@ -113,7 +119,7 @@ Content supports reliable interpretation by different user agents, including ass
 
 - [External primary reference](https://www.w3.org/WAI/WCAG22/Understanding/intro)
 
-**See also:** [Feeling Safe](experience.md#dfw-t0031), [Agentic Robustness](agentic-principles-and-robustness.md#dfw-t0157)
+**See also:** [Feeling Safe](experience.md#dfw-t0031), [Agentic Robustness](agentic-principles-and-robustness.md#dfw-t0157), [POURS](experience.md#dfw-t0108)
 
 <a id="dfw-t0153"></a>
 ## Conformance

@@ -14,7 +14,7 @@ Use the [Constitutional Knowledge Framework](README.md) to navigate the current 
 - The owner contribution preserves the definition, eight detailed robustness provisions and twelve LGIR provisions.
 - Separate editorial notes identify proposed qualifications and practical limits.
 
-Approval of the resolutions is not blanket approval of every glossary sentence. One exact definition has entry-level adoption; the other 167 entries remain proposed. LGIR, local A/AA labels and editorial notes have not been independently validated or adopted as a conformance scheme.
+Approval of the resolutions is not blanket approval of every glossary sentence. One exact definition has entry-level adoption; the other entries remain proposed. LGIR, local A/AA labels and editorial notes have not been independently validated or adopted as a conformance scheme.
 
 ## Read these next
 
