@@ -1,5 +1,11 @@
 # Changes
 
+## Proposed A11yQuest glossary comparison — 16 December 2026
+
+- Compare 58 terms with current records and document recommendations and relevant authoritative sources.
+- Propose four terminology entries and the A11y alias; preserve all existing approval states.
+- Include the comparison in the curated export, without copying the source glossary.
+
 ## Proposed terminology connections — 16 December 2026
 
 - Connect the existing functional and emotional POURS terms and add a cross-framework overview.

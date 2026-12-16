@@ -40,7 +40,7 @@ class TerminologyExport(unittest.TestCase):
     def test_every_canonical_term_is_preserved_with_qualifications(self):
         report=self.preview();original=[json.loads(l) for l in (self.root/'data/terms.jsonl').read_text().splitlines()]
         self.assertEqual(original,[json.loads(r['term_record_json']) for r in self.rows('terms.jsonl')])
-        self.assertEqual(169,report['record_counts']['terms']);self.assertEqual({'approved':1,'proposed_for_owner_review':168},report['term_approval_counts'])
+        self.assertEqual(173,report['record_counts']['terms']);self.assertEqual({'approved':1,'proposed_for_owner_review':172},report['term_approval_counts'])
         for r in self.rows('terms.jsonl'):self.assertIn('definition',json.loads(r['term_record_json']));self.assertIn('GOVERNANCE.md',json.loads(r['authority_context_json']))
     def test_definition_only_approval_does_not_expand(self):
         self.preview();r=next(r for r in self.rows('terms.jsonl') if r['adopted'])

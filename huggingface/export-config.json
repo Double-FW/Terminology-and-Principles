@@ -13,7 +13,8 @@
     "frameworks/Agentic_Proposal_Catalogue.md",
     "frameworks/Agentic_Robustness_and_LGIR_Notes.md",
     "frameworks/Agentic_Robustness_and_LGIR_User_Proposal.md",
-    "frameworks/POURS_and_Digital_Design_Principles.md"
+    "frameworks/POURS_and_Digital_Design_Principles.md",
+    "review/A11YQUEST_COMPARISON.md"
   ],
   "source_files": [
     "AGENTS.md",
@@ -31,7 +32,8 @@
     "data/agentic-criteria.json",
     "review/decisions.json",
     "LICENSE",
-    "frameworks/POURS_and_Digital_Design_Principles.md"
+    "frameworks/POURS_and_Digital_Design_Principles.md",
+    "review/A11YQUEST_COMPARISON.md"
   ],
   "approved_license_sha256": "718328364da5d7ba8e2fe2b00e16126f46714ef2d2e9d16b04cf2706d48142f1"
 }
