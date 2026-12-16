@@ -13,6 +13,7 @@ This repository is the constitutional governance layer for the Double FW ecosyst
 | Trace an example from evidence to decision and outcome | [Synthetic permit renewal](examples/synthetic_permit_renewal.md) and [governance YAML example](examples/governance_examples.yaml) |
 | Validate a repository snapshot | [Validation tests and commands](governance/VALIDATION_TESTS.md) |
 | Expose a graph through MCP or retrieve a stable object | [MCP reference model](governance/MCP_REFERENCE_MODEL.md) |
+| Connect POURS with digital design principles | [POURS and digital design principles](frameworks/POURS_and_Digital_Design_Principles.md) |
 | Find a specialist term and its review status | [Terminology glossary](terminology/glossary.md) and [existing terminology decisions](START_HERE.md) |
 
 ## Adopt and use the framework

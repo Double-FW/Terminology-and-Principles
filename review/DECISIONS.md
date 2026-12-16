@@ -4,6 +4,10 @@
 
 Gareth approved D01–D05, D07 and D08 in response to the short review. He supplied the replacement definition for D06. These are scoped decisions, not blanket approval of all entry wording or an agentic conformance framework. Read the [owner decision record](OWNER_DECISIONS_2026-11-20.md).
 
+## Proposed connections for review — 16 December 2026
+
+The functional/emotional term links, POURS overview and Dieter Rams digital interpretation entry DFW-T0169 are proposed for owner review. They do not change any existing approval or adopt the external interpretation as constitutional policy. Source relationships and limitations are recorded in the canonical term records and supplementary source manifest.
+
 ## D01 — Satisfactory, Satisfaction and POURS
 
 **Status:** Approved by Gareth Ford Williams on 20 November 2026. **Scope:** Proposed terminology resolution only; not blanket approval of all glossary entry wording or source frameworks.

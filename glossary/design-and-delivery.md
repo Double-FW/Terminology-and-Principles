@@ -299,3 +299,25 @@ The Double-FW approach to aligning organisational promise, product capability, s
 - [Double-FW/Synchronistic-Design-Formal-Operating-Model / Synchronistic_Design_Principles.md](https://github.com/Double-FW/Synchronistic-Design-Formal-Operating-Model/blob/8d3caf35eedc71c423f32c77947e3eb862066f61/Synchronistic_Design_Principles.md)
   - Context located at line 1, under “Synchronistic Design Principles”. This supports interpretation; it is not approval of this definition.
 
+<a id="dfw-t0169"></a>
+## Dieter Rams: digital and multimodal design principles
+
+**Reference:** DFW-T0169 · **Status:** Proposed for owner review · **Basis:** source grounded synthesis
+
+A Double FW interpretation of Dieter Rams’s ten principles as questions for designing useful, understandable and considerate digital products across modes of interaction.
+
+**Scope:** A working cross-repository orientation to Double FW’s digital interpretation; the source guide provides the full visual-first and audio-first explanations.
+
+**Distinctions and limits:** Distinguish Rams’s original product-design principles from Double FW’s digital interpretation. These are prompts for judgement, not WCAG requirements, a conformance checklist or evidence of a person’s experience.
+
+**Example:** Consider whether a new interaction adds meaningful capability and remains understandable when used visually or through audio.
+
+**Also encountered as:** Ten principles for good digital product design
+
+**Source context:**
+
+- [Double-FW/Inclusive-Product-Design-Principles / Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md](https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md)
+  - Context located at line 3, under “Reframing Dieter Rams for multimodal human experience”. This supports interpretation; it is not approval of this definition.
+
+**See also:** [POURS](experience.md#dfw-t0108)
+

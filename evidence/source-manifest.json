@@ -4363,5 +4363,17 @@
     "Presence is not evidence of agreement, adoption or authoritative definition.",
     "This inventory does not verify all onward URLs or legal/scientific claims.",
     "No private repository content was used."
+  ],
+  "supplementary_documents": [
+    {
+      "repository": "Double-FW/Inclusive-Product-Design-Principles",
+      "commit": "bf53256476ebd69ef3403b45be317f5401466f68",
+      "path": "Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "blob_sha": "b682e8b05b64f13fa7af5d8709855fda0febc0aa",
+      "url": "https://github.com/Double-FW/Inclusive-Product-Design-Principles/blob/bf53256476ebd69ef3403b45be317f5401466f68/Dieter_Rams_Digital_Product_Design_Principles_Multimodal.md",
+      "sha256": "011f355de4f6b0d3a68cb7bb84ef6dbd8ded1297d7f611253df7074affb31d66",
+      "reviewed_date": "2026-12-16",
+      "scope": "Individually inspected supplementary source; not part of the 20 November baseline literal scan."
+    }
   ]
 }

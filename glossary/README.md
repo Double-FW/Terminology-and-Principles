@@ -8,7 +8,7 @@ Seven original terminology resolutions are approved, and decision 6 has an owner
 
 - [Foundations](foundations.md) — 24 entries
 - [Experience](experience.md) — 21 entries
-- [Design and delivery](design-and-delivery.md) — 16 entries
+- [Design and delivery](design-and-delivery.md) — 17 entries
 - [Evidence and assurance](evidence-and-assurance.md) — 21 entries
 - [Governance](governance.md) — 18 entries
 - [AI and knowledge](ai-and-knowledge.md) — 9 entries
@@ -79,6 +79,7 @@ Seven original terminology resolutions are approved, and decision 6 has an owner
 | [Dataset card](ai-and-knowledge.md#dfw-t0097) | DFW-T0097 |
 | [Denominator](evidence-and-assurance.md#dfw-t0066) | DFW-T0066 |
 | [Design foundation](design-and-delivery.md#dfw-t0052) | DFW-T0052 |
+| [Dieter Rams: digital and multimodal design principles](design-and-delivery.md#dfw-t0169) | DFW-T0169 |
 | [Dignity](foundations.md#dfw-t0012) | DFW-T0012 |
 | [Emotional equity](experience.md#dfw-t0041) | DFW-T0041 |
 | [Engagement](experience.md#dfw-t0038) | DFW-T0038 |

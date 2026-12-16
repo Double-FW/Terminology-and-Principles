@@ -17,6 +17,17 @@ class IntegrityRegressions(unittest.TestCase):
     def change_record(self,mutator):
         p=self.root/'data/terms.jsonl';rows=[json.loads(l) for l in p.read_text().splitlines()];mutator(rows[0]);p.write_text(''.join(json.dumps(r)+'\n' for r in rows))
     def test_valid_draft(self):self.assertEqual([],check(self.root))
+    def test_pours_pairs_and_rams_source_remain_distinct_and_proposed(self):
+        rows=[json.loads(line) for line in (self.root/'data/terms.jsonl').read_text().splitlines()]
+        by_id={row['id']:row for row in rows}
+        for functional,emotional in [('DFW-T0149','DFW-T0028'),('DFW-T0150','DFW-T0029'),('DFW-T0151','DFW-T0030'),('DFW-T0152','DFW-T0031'),('DFW-T0024','DFW-T0032')]:
+            self.assertIn(emotional,by_id[functional]['related_terms'])
+            self.assertIn(functional,by_id[emotional]['related_terms'])
+        rams=by_id['DFW-T0169']
+        self.assertFalse(rams['adopted'])
+        self.assertEqual('proposed_for_owner_review',rams['review_status'])
+        self.assertIn('not WCAG requirements',rams['distinctions_and_limits'])
+        self.assertEqual('bf53256476ebd69ef3403b45be317f5401466f68',rams['sources'][0]['commit'])
     def test_false_approval_is_rejected(self):
         self.change_record(lambda r:r.update(review_status='approved',adopted=True,approved_by='Invented approval',approval_date='2026-11-20'))
         self.assertTrue(any('approval lacks' in e for e in check(self.root)))

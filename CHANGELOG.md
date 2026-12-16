@@ -1,5 +1,11 @@
 # Changes
 
+## Proposed terminology connections — 16 December 2026
+
+- Connect the existing functional and emotional POURS terms and add a cross-framework overview.
+- Add an attributed, proposed glossary orientation to Double FW’s digital and multimodal interpretation of Dieter Rams’s principles; record its separately inspected source.
+- Include the overview in the curated dataset export. Existing approvals and the 20 November source baseline are unchanged.
+
 ## 1.0.0 · Constitutional knowledge framework
 
 - Establish the ecosystem ontology, principle registry, authority hierarchy and adoption model.
