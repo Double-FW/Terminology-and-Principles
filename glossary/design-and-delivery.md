@@ -321,3 +321,21 @@ A Double FW interpretation of Dieter Rams’s ten principles as questions for de
 
 **See also:** [POURS](experience.md#dfw-t0108)
 
+<a id="dfw-t0170"></a>
+## Accessible name
+
+**Reference:** DFW-T0170 · **Status:** Proposed for owner review · **Basis:** source grounded synthesis
+
+Text by which software identifies a user interface element, calculated from applicable naming sources and exposed to accessibility technologies.
+
+**Scope:** Working terminology for review; consult the source and relevant context.
+
+**Distinctions and limits:** Use the relevant accessible name computation and host-language rules. A visible label and an accessible name can differ; a name alone does not make a component accessible.
+
+**Example:** A button labelled “Save” has an accessible name that identifies its action.
+
+**Source context:**
+
+- [External primary reference](https://www.w3.org/WAI/ARIA/apg/practices/names-and-descriptions/)
+- [External primary reference](https://a11yquest.com/guides/principles/glossary/#accessible-name)
+

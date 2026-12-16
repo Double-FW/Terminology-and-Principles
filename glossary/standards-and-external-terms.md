@@ -178,3 +178,21 @@ Accessibility Conformance Testing: work to document rules for evaluating content
 
 **See also:** [ACT-style test](evidence-and-assurance.md#dfw-t0076)
 
+<a id="dfw-t0171"></a>
+## WCAG conformance levels
+
+**Reference:** DFW-T0171 · **Status:** Proposed for owner review · **Basis:** source grounded synthesis
+
+WCAG 2 defines three levels of conformance: A, AA and AAA, each with corresponding success criteria and conformance requirements.
+
+**Scope:** Working terminology for review; consult the source and relevant context.
+
+**Distinctions and limits:** Conformance involves all applicable requirements at the claimed level, including lower-level criteria and other conformance requirements. Level AAA is not universally achievable for all content and does not guarantee access for everyone.
+
+**Example:** State the WCAG version, claimed level, scope and assessment evidence.
+
+**Source context:**
+
+- [External primary reference](https://www.w3.org/WAI/WCAG22/Understanding/conformance)
+- [External primary reference](https://a11yquest.com/guides/principles/glossary/#a-aa-and-aaa-conformance-levels)
+

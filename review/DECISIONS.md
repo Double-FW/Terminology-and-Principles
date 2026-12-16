@@ -8,6 +8,10 @@ Gareth approved D01–D05, D07 and D08 in response to the short review. He suppl
 
 The functional/emotional term links, POURS overview and Dieter Rams digital interpretation entry DFW-T0169 are proposed for owner review. They do not change any existing approval or adopt the external interpretation as constitutional policy. Source relationships and limitations are recorded in the canonical term records and supplementary source manifest.
 
+## A11yQuest comparison — proposed review
+
+The [58-term comparison](A11YQUEST_COMPARISON.md), four new entries DFW-T0170–DFW-T0173 and the A11y alias are proposed for owner review. The identity, legal and clinical recommendations require relevant specialist and lived-experience input. No earlier approval is extended.
+
 ## D01 — Satisfactory, Satisfaction and POURS
 
 **Status:** Approved by Gareth Ford Williams on 20 November 2026. **Scope:** Proposed terminology resolution only; not blanket approval of all glossary entry wording or source frameworks.

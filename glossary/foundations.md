@@ -18,10 +18,13 @@ Participation by disabled people through services, environments, information and
 
 **Example:** We tested access to the complete booking journey with the relevant technologies and people.
 
+**Also encountered as:** A11y
+
 **Source context:**
 
 - [Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base / UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base/blob/30bbebc03a8b85e8c8ae9bf33d75a5f9065e2a42/UX_and_Accessibility_as_Connected_but_Distinct_Disciplines.md)
   - Context located at line 2, under “”. This supports interpretation; it is not approval of this definition.
+- [External primary reference](https://a11yquest.com/guides/principles/glossary/#a11y)
 
 **See also:** [Usability](foundations.md#dfw-t0003), [Inclusion](foundations.md#dfw-t0002)
 
@@ -466,4 +469,40 @@ A person interacting with the product or service in the stated context.
   - Context located at line 8, under “AC01 — Define the accessibility outcome”. This supports interpretation; it is not approval of this definition.
 
 **See also:** [Customer](foundations.md#dfw-t0109)
+
+<a id="dfw-t0172"></a>
+## Neurodiversity
+
+**Reference:** DFW-T0172 · **Status:** Proposed for owner review · **Basis:** source grounded synthesis
+
+The natural variation in how human brains develop and function across people.
+
+**Scope:** Working terminology for review; consult the source and relevant context.
+
+**Distinctions and limits:** Neurodiversity concerns variation across people; it is not a diagnosis or a synonym for neurodivergence. Respect the language people use for themselves.
+
+**Example:** A team can consider a range of ways people process information without assuming a diagnosis.
+
+**Source context:**
+
+- [External primary reference](https://www.chelwest.nhs.uk/services/childrens-services/community-services/cheyne/conditions-and-developmental-differences/neurodiversity)
+- [External primary reference](https://a11yquest.com/guides/principles/glossary/#neurodiversity-nd)
+
+<a id="dfw-t0173"></a>
+## Neurodivergent
+
+**Reference:** DFW-T0173 · **Status:** Proposed for owner review · **Basis:** source grounded synthesis
+
+A term some people use when their brain functions or develops differently from what is considered typical.
+
+**Scope:** Working terminology for review; consult the source and relevant context.
+
+**Distinctions and limits:** This is not itself a diagnosis or a fixed list of conditions. People may prefer different identity or clinical language.
+
+**Example:** Ask a person what support and terminology they prefer rather than inferring either.
+
+**Source context:**
+
+- [External primary reference](https://www.chelwest.nhs.uk/services/childrens-services/community-services/cheyne/conditions-and-developmental-differences/neurodiversity)
+- [External primary reference](https://a11yquest.com/guides/principles/glossary/#neurodiversity-nd)
 

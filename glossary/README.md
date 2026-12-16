@@ -6,16 +6,16 @@ Seven original terminology resolutions are approved, and decision 6 has an owner
 
 ## Browse by topic
 
-- [Foundations](foundations.md) — 24 entries
+- [Foundations](foundations.md) — 26 entries
 - [Experience](experience.md) — 21 entries
-- [Design and delivery](design-and-delivery.md) — 17 entries
+- [Design and delivery](design-and-delivery.md) — 18 entries
 - [Evidence and assurance](evidence-and-assurance.md) — 21 entries
 - [Governance](governance.md) — 18 entries
 - [AI and knowledge](ai-and-knowledge.md) — 9 entries
 - [Media and specialist contexts](media-and-specialist-contexts.md) — 8 entries
 - [Cognitive principles](cognitive-principles.md) — 10 entries
 - [Organisational outcome set](organisational-outcome-set.md) — 20 entries
-- [Standards and external terms](standards-and-external-terms.md) — 9 entries
+- [Standards and external terms](standards-and-external-terms.md) — 10 entries
 - [Agentic principles and robustness](agentic-principles-and-robustness.md) — 12 entries
 
 ## Alphabetical index
@@ -29,6 +29,7 @@ Seven original terminology resolutions are approved, and decision 6 has an owner
 | [Accessibility tree](design-and-delivery.md#dfw-t0047) | DFW-T0047 |
 | [Accessible branding system](design-and-delivery.md#dfw-t0051) | DFW-T0051 |
 | [Accessible chart](media-and-specialist-contexts.md#dfw-t0107) | DFW-T0107 |
+| [Accessible name](design-and-delivery.md#dfw-t0170) | DFW-T0170 |
 | [Accessible typography](media-and-specialist-contexts.md#dfw-t0106) | DFW-T0106 |
 | [Accountability](governance.md#dfw-t0081) | DFW-T0081 |
 | [ACT (W3C)](standards-and-external-terms.md#dfw-t0155) | DFW-T0155 |
@@ -137,6 +138,8 @@ Seven original terminology resolutions are approved, and decision 6 has an owner
 | [Medical model](foundations.md#dfw-t0015) | DFW-T0015 |
 | [Model Context Protocol (MCP)](ai-and-knowledge.md#dfw-t0156) | DFW-T0156 |
 | [Navigation](experience.md#dfw-t0035) | DFW-T0035 |
+| [Neurodivergent](foundations.md#dfw-t0173) | DFW-T0173 |
+| [Neurodiversity](foundations.md#dfw-t0172) | DFW-T0172 |
 | [Non-apparent disability](foundations.md#dfw-t0018) | DFW-T0018 |
 | [Normative instruction](ai-and-knowledge.md#dfw-t0099) | DFW-T0099 |
 | [Not applicable](evidence-and-assurance.md#dfw-t0072) | DFW-T0072 |
@@ -191,3 +194,4 @@ Seven original terminology resolutions are approved, and decision 6 has an owner
 | [UX design system](design-and-delivery.md#dfw-t0050) | DFW-T0050 |
 | [Validation](evidence-and-assurance.md#dfw-t0067) | DFW-T0067 |
 | [WCAG](standards-and-external-terms.md#dfw-t0147) | DFW-T0147 |
+| [WCAG conformance levels](standards-and-external-terms.md#dfw-t0171) | DFW-T0171 |
