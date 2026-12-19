@@ -56,7 +56,7 @@ Carry source repository and immutable revision, document title and section, obje
 | --- | --- |
 | [Accessible Chatbots](https://github.com/Double-FW/Accessible-Chatbots) | Conversation participation, accessible interaction and documented evidence. |
 | [AI Accessibility Maturity Model](https://github.com/Double-FW/AI-Accessibility-Maturity-Model) | Assessment, findings, controls and accountable decisions. |
-| [Accessibility and Inclusive Design Knowledge Base](https://github.com/Double-FW/Accessibility-and-Inclusive-Design-Knowledge-Base) | Shared terms, claims, principles and technical source authority. |
+| [Design Thinking (draft for review)](https://github.com/Double-FW/Design_Thinking) | Application of shared terms, claims, principles and source authority to design. Terminology and Principles remains the authority for shared definitions; historical source evidence remains unchanged. |
 | [Cognitive UX Design](https://github.com/Double-FW/Cognitive-UX-Design) | Cognitive needs, barriers, findings and evidence. |
 | [Task Analysis Framework](https://github.com/Double-FW/Task-Analysis-for-Comparative-Accessibility-Evaluation-of-Internal-Systems) | Task, journey, measures and Comparable Experience. |
 | Standards, Disability Bias and Agentic AI | Source authority, AI judgement, bias claims and evidence. |
