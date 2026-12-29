@@ -13,6 +13,10 @@ Use Double-FW interpretations for Double-FW methods within their approved scope.
 3. Report scope, named owner, authority level, record state, evidence gaps and confidence. Route disputed applicability, consequential inference and unresolved conflicts to the accountable owner. Never infer a live approval from a model's output, an example or a passing structural validation.
 4. Update the machine registries and their corresponding human-readable pages together. Preserve identifiers or record an explicit migration. Check both validation suites before advancing changes. Use repository governance for cross-repository adoption.
 
+## Human-readable catalogue proposals
+
+For owner-authorised catalogue work, consult [the proposed catalogue convention](governance/HUMAN_READABLE_CATALOGUE_CONVENTION.md). It is a navigation and editorial proposal, not an adopted constitutional requirement. Resolve entries to full canonical sources at pinned revisions; retain existing IDs, types, status, authority and limitations. Do not treat generated views as independent evidence, authorisation or approved ingestion sources. Keep evaluator and restricted material isolated.
+
 ## Read and retrieve specialist terminology
 
 Read README, START_HERE, GOVERNANCE, the applicable term record, its supporting source and relevant decision-register entry. Retrieve the full record including definition_type, review_status, scope, distinctions_and_limits, examples, sources and source qualifications. A short definition without those fields is insufficient for consequential use.

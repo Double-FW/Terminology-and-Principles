@@ -43,6 +43,16 @@ class IntegrityRegressions(unittest.TestCase):
     def test_broken_local_navigation_is_rejected(self):
         p=self.root/'README.md';p.write_text(p.read_text()+'\n[Missing](missing.md)\n')
         self.assertTrue(any('missing local destination' in e for e in check(self.root)))
+    def test_catalogue_proposal_local_navigation_is_checked(self):
+        p=self.root/'governance/HUMAN_READABLE_CATALOGUE_CONVENTION.md'
+        p.write_text(p.read_text()+'\n[Missing section](#nonexistent-section)\n')
+        self.assertTrue(any('missing anchor' in e and p.name in e for e in check(self.root)))
+    def test_unadopted_catalogue_proposal_is_not_an_export_source(self):
+        config=json.loads((self.root/'huggingface/export-config.json').read_text())
+        path='governance/HUMAN_READABLE_CATALOGUE_CONVENTION.md'
+        self.assertTrue((self.root/path).is_file())
+        for field in ('document_files','source_files'):
+            self.assertNotIn(path,config[field])
     def test_stale_generated_view_is_rejected(self):
         p=self.root/'glossary/foundations.md';p.write_text(p.read_text()+'\nUntracked change.\n')
         self.assertTrue(any('Stale generated view' in e for e in check(self.root)))
