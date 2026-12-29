@@ -9,6 +9,7 @@ This repository is the constitutional governance layer for the Double FW ecosyst
 | Define a concept and see which relationships and principles apply | [Ontology](governance/ONTOLOGY.md) and [machine-readable rules](governance/ontology.json) |
 | Look up a principle by stable ID | [Principle registry](governance/PRINCIPLE_REGISTRY.md) and [registry JSON](governance/principles.json) |
 | Adopt the framework, assign ownership or resolve authority conflicts | [Repository governance and governed repositories](governance/REPOSITORY_GOVERNANCE.md) |
+| Review the proposed reusable identifier convention for guidance documents | [Guidance identifier namespaces proposal](review/GUIDANCE_IDENTIFIER_NAMESPACE_PROPOSAL.md) (not adopted) |
 | Author a claim, finding, recommendation or other object | [Knowledge object specification](governance/KNOWLEDGE_OBJECT_SPECIFICATION.md) and [claim schema](schemas/claim.schema.json) |
 | Trace an example from evidence to decision and outcome | [Synthetic permit renewal](examples/synthetic_permit_renewal.md) and [governance YAML example](examples/governance_examples.yaml) |
 | Validate a repository snapshot | [Validation tests and commands](governance/VALIDATION_TESTS.md) |
