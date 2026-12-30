@@ -17,6 +17,10 @@ Use Double-FW interpretations for Double-FW methods within their approved scope.
 
 For owner-authorised catalogue work, consult [the proposed catalogue convention](governance/HUMAN_READABLE_CATALOGUE_CONVENTION.md). It is a navigation and editorial proposal, not an adopted constitutional requirement. Resolve entries to full canonical sources at pinned revisions; retain existing IDs, types, status, authority and limitations. Do not treat generated views as independent evidence, authorisation or approved ingestion sources. Keep evaluator and restricted material isolated.
 
+## Repository rationalisation proposals
+
+For owner-authorised maintenance, consult the [proposed repository rationalisation convention](governance/REPOSITORY_RATIONALISATION_CONVENTION.md). Audit at pinned revisions, preserve owning sources and unique content, and distinguish navigation, generated views, history and assurance material. A candidate inventory is not permission to delete files. Identify and verify dependencies, establish replacements, retain historical provenance and seek scoped owner approval before retirement. Keep private and evaluator material isolated; do not change publication or ingestion permissions.
+
 ## Read and retrieve specialist terminology
 
 Read README, START_HERE, GOVERNANCE, the applicable term record, its supporting source and relevant decision-register entry. Retrieve the full record including definition_type, review_status, scope, distinctions_and_limits, examples, sources and source qualifications. A short definition without those fields is insufficient for consequential use.

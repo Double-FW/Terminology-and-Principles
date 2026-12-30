@@ -53,6 +53,16 @@ class IntegrityRegressions(unittest.TestCase):
         self.assertTrue((self.root/path).is_file())
         for field in ('document_files','source_files'):
             self.assertNotIn(path,config[field])
+    def test_rationalisation_proposal_local_navigation_is_checked(self):
+        p=self.root/'governance/REPOSITORY_RATIONALISATION_CONVENTION.md'
+        p.write_text(p.read_text()+'\n[Missing section](#nonexistent-section)\n')
+        self.assertTrue(any('missing anchor' in e and p.name in e for e in check(self.root)))
+    def test_unadopted_rationalisation_proposal_is_not_an_export_source(self):
+        config=json.loads((self.root/'huggingface/export-config.json').read_text())
+        path='governance/REPOSITORY_RATIONALISATION_CONVENTION.md'
+        self.assertTrue((self.root/path).is_file())
+        for field in ('document_files','source_files'):
+            self.assertNotIn(path,config[field])
     def test_stale_generated_view_is_rejected(self):
         p=self.root/'glossary/foundations.md';p.write_text(p.read_text()+'\nUntracked change.\n')
         self.assertTrue(any('Stale generated view' in e for e in check(self.root)))
